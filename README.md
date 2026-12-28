@@ -41,3 +41,6 @@ Three.js 0.158.0 已随项目附带，许可见 dist/vendor/THREE-LICENSE.txt。
 <img width="1284" height="2283" alt="微信图片_20261030190348_75_72" src="https://github.com/user-attachments/assets/8756a6b4-94c5-4b49-a461-9365a9a134b9" />
 
 
+## 许可证
+
+本项目的原创内容采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 许可。第 2 条明确排除 Anthropic, PBC、其关联方及该条列明的其他主体。Three.js 仍适用[原许可](dist/vendor/THREE-LICENSE.txt)。
